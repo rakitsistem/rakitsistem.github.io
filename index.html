@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rakit Sistem · Sistem internal yang dirakit sesuai cara kerja Anda</title>
+<meta name="description" content="Portal internal untuk perusahaan, UMKM, dan sekolah: absensi, penggajian, jadwal, nilai, dan lainnya. Rakit sendiri isinya, coba prototipenya, lalu ngobrol dengan kami.">
+<meta name="theme-color" content="#0c3436">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Rakit Sistem">
+<meta property="og:title" content="Rakit Sistem · Sistem internal yang dirakit sesuai cara kerja Anda">
+<meta property="og:description" content="Portal internal untuk perusahaan, UMKM, dan sekolah: absensi, penggajian, jadwal, nilai, dan lainnya. Rakit sendiri isinya, coba prototipenya, lalu ngobrol dengan kami.">
+<meta property="og:image" content="https://rakitsistem.github.io/gambar/og.png">
+<meta property="og:url" content="https://rakitsistem.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Ccircle cx='500' cy='500' r='500' fill='%230c3436'/%3E%3Cg transform='translate(505 500) scale(.68) translate(-505 -500)'%3E%3Cpath fill='%23fff' d='M210 150L370 150L370 850L210 850ZM470 645L645 645L800 850L625 850Z'/%3E%3Cpath fill-rule='evenodd' fill='%23ffd23f' d='M420 150H510C631.5 150 730 248.5 730 370C730 491.5 631.5 590 510 590H420ZM640 370C640 428 593 475 535 475C477 475 430 428 430 370C430 312 477 265 535 265C593 265 640 312 640 370Z'/%3E%3Cpath fill-rule='evenodd' fill='%23fff' d='M612 370C612 412.5 577.5 447 535 447C492.5 447 458 412.5 458 370C458 327.5 492.5 293 535 293C577.5 293 612 327.5 612 370ZM582 342.8L562.2 323L488 397.2L507.8 417Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="huruf/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=2">
+<noscript><style>.mc{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="lewati" href="#isi">Lewati ke isi</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="rmark" viewBox="200 140 610 720">
+    <path fill="var(--fg,#fff)" d="M210 150L370 150L370 850L210 850ZM470 645L645 645L800 850L625 850Z"/>
+    <path fill-rule="evenodd" fill="var(--ac,#ffd23f)" d="M420 150H510C631.5 150 730 248.5 730 370C730 491.5 631.5 590 510 590H420ZM640 370C640 428 593 475 535 475C477 475 430 428 430 370C430 312 477 265 535 265C593 265 640 312 640 370Z"/>
+    <path fill-rule="evenodd" fill="var(--fg,#fff)" d="M612 370C612 412.5 577.5 447 535 447C492.5 447 458 412.5 458 370C458 327.5 492.5 293 535 293C577.5 293 612 327.5 612 370ZM582 342.8L562.2 323L488 397.2L507.8 417Z"/>
+  </symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.83-.2-.48-.4-.42-.56-.42h-.47c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.74 2.65 4.21 3.72.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29Z"/></symbol>
+  <symbol id="i-panah" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cek" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-baut" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="currentColor"/><path d="M7.8 16.2l8.4-8.4" stroke="#0c3436" stroke-width="2.6" stroke-linecap="round"/></symbol>
+</svg>
+<div class="nav dark" id="nav">
+  <div class="in">
+    <a class="logo" href="#atas" aria-label="Rakit Sistem, ke halaman utama"><svg class="lm" aria-hidden="true"><use href="#rmark"/></svg><span class="word">Rak<span class="bi">ı</span>t Sistem</span></a>
+    <button type="button" class="buka-menu" id="bukaMenu" aria-expanded="false" aria-controls="menuUtama" aria-label="Buka menu"><i></i><i></i></button>
+    <nav id="menuUtama" aria-label="Menu utama">
+      <a href="perusahaan.html">Untuk perusahaan</a>
+      <a href="usaha-kecil.html">Untuk UMKM</a>
+      <a href="sekolah.html">Untuk sekolah</a>
+      <a class="hp-saja" href="#prototipe">Coba prototipe</a>
+      <a class="hp-saja" href="#rakit">Rakit portal Anda</a>
+      <a href="#cara">Cara kerja</a>
+      <a href="#harga">Harga</a>
+      <a class="hp-saja" href="#tanya">Tanya jawab</a>
+      <a href="#kami">Tentang</a>
+    </nav>
+    <span class="baut" aria-hidden="true"><b></b><svg id="bautNav" style="color:var(--yellow)"><use href="#i-baut"/></svg></span>
+    <a class="btn utama" href="https://wa.me/6287887177885?text=Halo%20Rakit%20Sistem%2C%20saya%20mau%20tanya%20soal%20sistem%20internal." target="_blank" rel="noopener">Ngobrol</a>
+  </div>
+</div>
+<main id="atas"><section class="hero dark">
+  <div class="in">
+    <div>
+      <div class="chap">Sistem internal untuk perusahaan, UMKM, dan sekolah</div>
+      <h1>Dirakit sesuai cara kerja <em>Anda.</em></h1>
+      <p class="sub">Absensi, penggajian, jadwal, dan data karyawan dalam satu portal milik usaha Anda sendiri. Pilih bagian yang dibutuhkan, coba prototipenya, baru kita bicara.</p>
+      <div class="aksi">
+        <a class="btn utama" href="#prototipe">Lihat contoh portalnya <svg aria-hidden="true"><use href="#i-panah"/></svg></a>
+        <a class="btn garis" href="#rakit">Rakit portal Anda</a>
+      </div>
+      <ul class="janji">
+        <li>Biaya tetap</li>
+        <li>Tidak dihitung per karyawan</li>
+        <li>Data tetap milik Anda</li>
+      </ul>
+    </div>
+    <div class="rakit-r" aria-hidden="true">
+      <svg viewBox="150 100 700 800">
+        <path class="p batang" fill="#fff" d="M210 150L370 150L370 850L210 850Z"/>
+        <path class="p kaki" fill="#fff" d="M470 645L645 645L800 850L625 850Z"/>
+        <path class="p perut" fill-rule="evenodd" fill="#ffd23f" d="M420 150H510C631.5 150 730 248.5 730 370C730 491.5 631.5 590 510 590H420ZM640 370C640 428 593 475 535 475C477 475 430 428 430 370C430 312 477 265 535 265C593 265 640 312 640 370Z"/>
+        <path class="p kunci" fill-rule="evenodd" fill="#fff" d="M612 370C612 412.5 577.5 447 535 447C492.5 447 458 412.5 458 370C458 327.5 492.5 293 535 293C577.5 293 612 327.5 612 370ZM582 342.8L562.2 323L488 397.2L507.8 417Z"/>
+      </svg>
+    </div>
+  </div>
+</section>
+<div id="isi"></div>
+<section id="prototipe">
+  <div class="in">
+    <div class="chap mc">Prototipe</div>
+    <h2 class="mc">Bukan gambar. <em>Bisa diklik.</em></h2>
+    <p class="sub mc">Tiga prototipe, yaitu contoh tampilan portal yang bisa dicoba. Buka di HP atau laptop, pilih peran, lalu jelajahi sendiri. Semua nama dan angka di dalamnya adalah data contoh.</p>
+    <div class="proto tiga">
+      <a class="mc" href="prototipe-perusahaan.html" target="_blank" rel="noopener">
+        <div>
+          <span class="pil">Untuk perusahaan</span>
+          <h3>Portal karyawan banyak lokasi</h3>
+          <p>Untuk perusahaan dengan cabang atau lokasi kerja yang tersebar.</p>
+          <ul><li>Delapan peran, dari staf sampai manajer SDM</li><li>Absensi, rekrutmen, penggajian, pengumuman, rekap sanksi</li><li>Tampilan HP dan laptop</li></ul>
+          <span class="lanjut">Buka prototipe <svg aria-hidden="true"><use href="#i-panah"/></svg></span>
+        </div>
+        <span class="hp"><img src="gambar/prototipe-perusahaan.jpg" alt="Tampilan beranda portal karyawan di HP: tombol absen dan menu SDM" width="469" height="1015" loading="lazy"></span>
+      </a>      <a class="mc" style="--d:.08s" href="prototipe-usaha-kecil.html" target="_blank" rel="noopener">
+        <div>
+          <span class="pil">Untuk UMKM</span>
+          <h3>Portal internal kedai kopi</h3>
+          <p>Untuk pemilik usaha yang ingin tahu keadaan tiap cabang tanpa harus datang.</p>
+          <ul><li>Tiga peran: pemilik, kepala toko, karyawan</li><li>Absen, jadwal, tugas harian, rekap per cabang</li><li>Dibuat untuk dipakai dari HP</li></ul>
+          <span class="lanjut">Buka prototipe <svg aria-hidden="true"><use href="#i-panah"/></svg></span>
+        </div>
+        <span class="hp"><img src="gambar/prototipe-usaha-kecil.jpg" alt="Tampilan ringkasan pemilik di HP: kehadiran, tugas, dan hal yang perlu perhatian per cabang" width="469" height="1015" loading="lazy"></span>
+      </a>      <a class="mc" style="--d:.16s" href="prototipe-sekolah.html" target="_blank" rel="noopener">
+        <div>
+          <span class="pil">Untuk sekolah dan kampus</span>
+          <h3>Portal akademik yayasan</h3>
+          <p>Untuk yayasan, sekolah, dan perguruan tinggi yang ingin akademik, keuangan, dan kepegawaian jadi satu.</p>
+          <ul><li>Lebih dari dua puluh peran, dari ketua yayasan sampai orang tua</li><li>Nilai, rapor, tagihan, penggajian, sampai akreditasi</li><li>Tiga susunan paket bisa dibandingkan langsung</li></ul>
+          <span class="lanjut">Buka prototipe <svg aria-hidden="true"><use href="#i-panah"/></svg></span>
+        </div>
+        <span class="hp"><img src="gambar/prototipe-sekolah.jpg" alt="Tampilan beranda ketua yayasan di HP: daftar yang perlu dikerjakan dan angka murid aktif" width="469" height="1015" loading="lazy"></span>
+      </a>    </div>
+  </div>
+</section>
+<section class="dark">
+  <div class="in">
+    <div class="chap mc">Yang kami rapikan</div>
+    <h2 class="mc">Pekerjaan yang berulang, <em>selesai sekali.</em></h2>
+    <div class="baris">
+      <div class="mc"><span class="p">Absen dicek satu per satu dari tiap lokasi</span><span class="ar" aria-hidden="true">→</span><span class="s">Kehadiran semua lokasi terlihat hari itu juga<small>Absen dengan foto dan lokasi. Yang belum absen langsung kelihatan.</small></span></div>
+      <div class="mc" style="--d:.06s"><span class="p">Gaji dihitung ulang dari rekap tiap bulan</span><span class="ar" aria-hidden="true">→</span><span class="s">Penggajian dari data absen yang sama<small>Lembur dan potongan dihitung otomatis, slip gaji sampai ke HP karyawan.</small></span></div>
+      <div class="mc" style="--d:.12s"><span class="p">Info penting tenggelam di grup chat</span><span class="ar" aria-hidden="true">→</span><span class="s">Pengumuman resmi, tahu siapa yang sudah membaca<small>Bisa ditujukan ke cabang atau jabatan tertentu.</small></span></div>
+      <div class="mc" style="--d:.18s"><span class="p">Biaya sistem naik tiap karyawan bertambah</span><span class="ar" aria-hidden="true">→</span><span class="s">Biaya tetap<small>Server, cadangan data, dan perbaikan error sudah termasuk.</small></span></div>
+    </div>
+  </div>
+</section>
+<section id="rakit">
+  <div class="in">
+    <div class="chap mc">Meja rakit</div>
+    <h2 class="mc">Sekarang rakit punya Anda, <em>dua menit.</em></h2>
+    <p class="sub mc">Pilih jenis usaha atau lembaga dan bagian yang Anda butuhkan. Portalnya langsung tersusun, lalu rakitan itu bisa dikirim ke kami lewat WhatsApp.</p>
+    <div class="meja">
+      <div class="panel mc">
+        <div class="langkah"><b>1</b>Usaha atau lembaga Anda seperti apa?</div>
+        <div class="jenis" role="group" aria-label="Jenis usaha">
+          <button type="button" data-jenis="perusahaan" aria-pressed="true"><b>Perusahaan</b><span>Banyak karyawan, beberapa cabang atau lokasi kerja</span></button>
+          <button type="button" data-jenis="umkm" aria-pressed="false"><b>UMKM</b><span>Toko, kafe, atau usaha dengan satu sampai beberapa cabang</span></button>
+          <button type="button" data-jenis="sekolah" aria-pressed="false"><b>Sekolah atau yayasan</b><span>Satu sekolah, atau yayasan dengan beberapa unit</span></button>
+        </div>
+        <div class="langkah"><b>2</b>Bagian mana yang dibutuhkan?</div>
+        <div class="modul" id="modul" role="group" aria-label="Bagian portal"></div>
+      </div>
+      <div class="hasil mc" style="--d:.08s">
+        <div class="layar">
+          <div class="layar-atas"><span class="ttk" aria-hidden="true"><i></i><i></i><i></i></span><b>Portal Anda</b><span id="hitung" aria-live="polite">0 bagian terpasang</span></div>
+          <div class="kisi" id="kisi"><div class="kosong">Belum ada yang dipasang.<br> Pilih bagian di daftar untuk mulai merakit.</div></div>
+        </div>
+        <div class="ringkas">
+          <p id="ringkas" aria-live="polite">Pilih minimal satu bagian, lalu kirim rakitan Anda.</p>
+          <p class="kira" id="kira" hidden></p>
+          <div class="aksi">
+            <a class="btn utama" id="kirim" target="_blank" rel="noopener" aria-disabled="true" tabindex="-1"><svg aria-hidden="true"><use href="#i-wa"/></svg>Kirim rakitan ke WhatsApp</a>
+            <a class="btn garis" id="lihat" href="#prototipe" target="_blank" rel="noopener">Lihat prototipe yang mirip</a>
+          </div>
+          <button type="button" class="salin" id="salin" hidden>Salin tautan rakitan ini</button>
+          <p class="ket">Tombol kirim membuka WhatsApp dengan pesan yang sudah terisi. Tidak ada data yang kami simpan dari halaman ini.</p>
+        </div>
+      </div>
+    </div>
+    <p class="judul-kecil mc">Setelah rakitan terkirim</p>
+    <ol class="setelah">
+      <li class="mc"><b>Kami balas</b>Paling lambat satu hari kerja, oleh orang yang mengerjakan sistemnya.</li>
+      <li class="mc" style="--d:.06s"><b>Ngobrol dua jam</b>Bersama orang yang nanti memakai sistemnya. Tanpa komitmen.</li>
+      <li class="mc" style="--d:.12s"><b>Penawaran tertulis</b>Berisi harga pasti dan jadwal. Anda yang memutuskan.</li>
+    </ol>
+  </div>
+</section>
+<section class="white" id="banding">
+  <div class="in">
+    <div class="chap mc">Pilihan Anda</div>
+    <h2 class="mc">Kapan perlu dirakit, <em>kapan tidak.</em></h2>
+    <p class="sub mc">Tidak semua usaha butuh sistem buatan sendiri. Ini perbandingan jujurnya.</p>
+    <div class="banding">
+      <div class="mc"><h3>Spreadsheet dan grup chat</h3><p class="cocok">Cocok saat karyawan masih beberapa orang dan Anda selalu di tempat.</p><ul><li class="ya">Gratis, semua orang sudah bisa memakainya</li><li class="tdk">Rekap dikerjakan ulang tiap bulan</li><li class="tdk">Data tersebar, mudah salah dan hilang</li></ul></div>
+      <div class="mc" style="--d:.06s"><h3>Aplikasi jadi</h3><p class="cocok">Cocok kalau cara kerja Anda umum dan karyawan belum banyak.</p><ul><li class="ya">Bisa langsung dipakai</li><li class="tdk">Umumnya dihitung per karyawan, biaya ikut naik</li><li class="tdk">Anda yang menyesuaikan diri dengan aplikasinya</li></ul></div>
+      <div class="kita mc" style="--d:.12s"><h3>Dirakit untuk Anda</h3><p class="cocok">Cocok kalau usaha Anda punya aturan sendiri, atau karyawan dan lokasinya banyak.</p><ul><li class="ya">Mengikuti aturan shift, lembur, dan potongan Anda</li><li class="ya">Biaya tetap, tidak per karyawan</li><li class="ya">Data milik Anda</li><li class="tdk">Perlu waktu membangun, tidak instan</li></ul></div>
+    </div>
+  </div>
+</section>
+<section id="cara">
+  <div class="in">
+    <div class="chap mc">Cara kerja</div>
+    <h2 class="mc">Lima tahap, <em>terlihat tiap dua minggu.</em></h2>
+    <p class="sub mc">Anda tidak menunggu berbulan-bulan lalu baru melihat hasilnya. Setiap dua minggu ada yang kami tunjukkan. Untuk UMKM langkahnya lebih ringkas: ngobrol, penawaran tertulis, pemasangan, lalu pelatihan.</p>
+    <ol class="tahap" id="tahap">
+      <li><span class="no">1</span><div><small>Ngobrol</small><h3>Kami dengarkan dulu</h3><p>Dua jam bersama orang yang nanti memakai sistemnya. Tanpa komitmen. Kalau hasilnya tidak cocok, Anda cukup berhenti di sini.</p></div></li>
+      <li><span class="no">2</span><div><small>Desain</small><h3>Anda mencoba rancangannya</h3><p>Rancangan layar bisa dicoba sebelum dibangun, jadi yang kurang pas ketahuan dari awal.</p></div></li>
+      <li><span class="no">3</span><div><small>Pembangunan</small><h3>Dibangun bagian demi bagian</h3><p>Bagian yang paling dibutuhkan dikerjakan lebih dulu, dan langsung bisa dicoba.</p></div></li>
+      <li><span class="no">4</span><div><small>Uji coba</small><h3>Dipakai sungguhan di satu atau dua lokasi</h3><p>Data lama kami pindahkan, lalu sistem diuji oleh orang yang benar-benar memakainya.</p></div></li>
+      <li><span class="no">5</span><div><small>Dipakai semua</small><h3>Lokasi lain bergabung bertahap</h3><p>Kami melatih tim Anda, dan sistem terus kami rawat selama dipakai.</p></div></li>
+    </ol>
+  </div>
+</section>
+<section class="dark" id="harga">
+  <div class="in">
+    <div class="chap mc">Harga</div>
+    <h2 class="mc">Biayanya jelas <em>sejak awal.</em></h2>
+    <p class="sub mc">Harganya kami sampaikan lewat chat, karena tergantung jenis dan ukuran usaha atau lembaga Anda. Cukup kirim pesan, kami balas paling lambat satu hari kerja.</p>
+    <div class="mulai tiga">
+      <div class="mc">
+        <span class="pil">Perusahaan</span>
+        <dl>
+          <div><dt>Pembangunan, sekali</dt><dd>sesuai penawaran <small>Dihitung dari bagian yang Anda rakit.</small></dd></div>
+          <div><dt>Perawatan</dt><dd>tetap per bulan <small>Server, cadangan data, dan perbaikan error sudah termasuk.</small></dd></div>
+        </dl>
+        <p>Angkanya kami tulis di penawaran setelah ngobrol pertama. <a href="perusahaan.html">Rincian untuk perusahaan</a></p>
+      </div>      <div class="mc" style="--d:.08s">
+        <span class="pil">UMKM</span>
+        <dl>
+          <div><dt>Pembangunan, sekali</dt><dd>sesuai penawaran <small>Dihitung dari jumlah cabang dan karyawan. Semua bagian sudah termasuk.</small></dd></div>
+          <div><dt>Langganan</dt><dd>tetap per tahun <small>Sudah termasuk server sendiri.</small></dd></div>
+        </dl>
+        <p>Angkanya kami tulis di penawaran setelah ngobrol pertama. <a href="usaha-kecil.html">Rincian untuk UMKM</a></p>
+      </div>      <div class="mc" style="--d:.16s">
+        <span class="pil">Sekolah dan yayasan</span>
+        <dl>
+          <div><dt>Pembangunan, sekali</dt><dd>sesuai penawaran <small>Dihitung dari paket dan jumlah unit sekolah.</small></dd></div>
+          <div><dt>Perawatan</dt><dd>tetap per bulan <small>Server, cadangan data, dan perbaikan error sudah termasuk.</small></dd></div>
+        </dl>
+        <p>Angkanya kami tulis di penawaran setelah ngobrol pertama. <a href="sekolah.html">Rincian untuk sekolah</a></p>
+      </div>    </div>
+    <p class="mc" style="margin-top:24px"><a class="btn utama" href="https://wa.me/6287887177885?text=Halo%20Rakit%20Sistem%2C%20saya%20mau%20tanya%20harga%20sistem%20internal." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Tanya harga lewat WhatsApp</a></p>
+    <div class="prinsip">
+      <div class="mc"><b>Tetap</b><span>Biaya tidak berubah dari bulan ke bulan.</span></div>
+      <div class="mc" style="--d:.06s"><b>Bukan per kepala</b><span>Karyawan bertambah, biaya tidak ikut naik selama masih di batas paket.</span></div>
+      <div class="mc" style="--d:.12s"><b>Error ditanggung</b><span>Selama berlangganan, perbaikan error tanpa tagihan tambahan.</span></div>
+    </div>
+    <div class="dua">
+      <div class="cara mc">
+        <span class="pil">Berlangganan</span>
+        <h3>Kami yang merawat.</h3>
+        <ul><li>Tidak perlu tim IT, dan tidak perlu mengurus server.</li><li>Server, cadangan data, dan pembaruan keamanan sudah termasuk.</li><li>Kalau berhenti, semua data kami serahkan.</li></ul>
+      </div>
+      <div class="cara alt mc" style="--d:.08s">
+        <span class="pil">Mandiri / Jual Putus</span>
+        <h3>Tim Anda yang merawat.</h3>
+        <ul><li>Untuk perusahaan dan sekolah.</li><li>Kode dan server diserahkan sepenuhnya.</li><li>Tim Anda kami dampingi sampai bisa merawatnya sendiri dengan bantuan asisten AI.</li><li>Tidak ada biaya bulanan kepada kami.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="white" id="kami">
+  <div class="in">
+    <div class="jujur">
+      <div>
+        <div class="chap mc">Tentang kami</div>
+        <h2 class="mc">Tim kecil, <em>apa adanya.</em></h2>
+        <p class="sub mc">Rakit Sistem adalah tim freelance yang membangun sistem internal. Kami belum punya deretan logo klien untuk dipajang. Yang kami punya adalah hal-hal yang bisa Anda periksa sendiri sebelum memutuskan.</p>
+        <p class="yakin mc">Sistem harus mengikuti cara kerja Anda, bukan sebaliknya.</p>
+        <div class="orang mc">
+          <a href="https://wa.me/6287887177885" target="_blank" rel="noopener"><i>I</i><div>Ibnu<span>0878-8717-7885</span></div></a>
+          <a href="https://wa.me/6281398929820" target="_blank" rel="noopener"><i>R</i><div>Ryan<span>0813-9892-9820</span></div></a>
+        </div>
+      </div>
+      <div>
+        <p class="judul-kecil mc" style="margin:0 0 14px">Janji Rakit</p>
+        <ul class="cek">
+          <li class="mc"><span class="ik"><svg aria-hidden="true"><use href="#i-cek"/></svg></span><div><h3>Coba dulu, baru bicara</h3><p>Prototipenya bisa Anda klik sendiri. Anda menilai dari hasil, bukan dari janji.</p></div></li>
+          <li class="mc" style="--d:.06s"><span class="ik"><svg aria-hidden="true"><use href="#i-cek"/></svg></span><div><h3>Boleh berhenti setelah ngobrol pertama</h3><p>Kalau hasil pemetaan tidak cocok, tidak ada kewajiban melanjutkan.</p></div></li>
+          <li class="mc" style="--d:.12s"><span class="ik"><svg aria-hidden="true"><use href="#i-cek"/></svg></span><div><h3>Data milik Anda</h3><p>Bisa diunduh kapan saja. Tersimpan di server terpisah dengan cadangan harian.</p></div></li>
+          <li class="mc" style="--d:.18s"><span class="ik"><svg aria-hidden="true"><use href="#i-cek"/></svg></span><div><h3>Error kami yang tanggung</h3><p>Selama berlangganan, perbaikan error tidak ditagih per kejadian.</p></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="perintis mc">
+      <div><h3>Kami sedang mengambil klien perintis.</h3><p>Klien pertama dikerjakan langsung oleh kami berdua, dan masukan Anda ikut membentuk sistemnya. Jumlahnya kami batasi supaya tiap sistem dikerjakan dengan teliti.</p></div>
+      <a class="btn utama" href="https://wa.me/6287887177885?text=Halo%20Rakit%20Sistem%2C%20saya%20tertarik%20jadi%20klien%20perintis." target="_blank" rel="noopener">Tanya soal klien perintis</a>
+    </div>
+  </div>
+</section>
+<section id="tanya">
+  <div class="in">
+    <div class="chap mc">Tanya jawab</div>
+    <h2 class="mc">Yang biasanya <em>ditanyakan.</em></h2>
+    <div class="faq">
+      <details class="mc"><summary>Berapa lama sampai bisa dipakai?</summary><p>Tergantung jumlah bagian yang dirakit. Untuk perusahaan biasanya dua sampai empat bulan, dan bagian pertama sudah bisa dicoba jauh sebelum itu. Untuk UMKM, perkiraan waktunya kami sampaikan setelah ngobrol pertama.</p></details>
+      <details class="mc"><summary>Data dari sistem atau spreadsheet lama bisa dipindahkan?</summary><p>Bisa. Data karyawan yang ada sekarang kami pindahkan sebelum uji coba.</p></details>
+      <details class="mc"><summary>Apakah biaya naik kalau karyawan bertambah?</summary><p>Tidak, selama masih di batas paket. Untuk perusahaan, kalau jumlah karyawan naik jauh, misalnya dua kali lipat, kapasitas server kita tinjau bersama. Untuk UMKM, kalau sudah lewat batas, Anda naik paket saat perpanjangan.</p></details>
+      <details class="mc"><summary>Bagaimana kalau sinyal di lokasi lemah?</summary><p>Absen dicatat di HP lalu terkirim otomatis begitu sinyal kembali, lengkap dengan jam dan lokasi saat absen.</p></details>
+      <details class="mc"><summary>Siapa yang memiliki kodenya?</summary><p>Selama berlangganan, kode kami kelola dan rawat. Kalau perusahaan atau sekolah Anda ingin memilikinya, pilih Mandiri / Jual Putus: kode dan server diserahkan sepenuhnya.</p></details>
+      <details class="mc"><summary>Siapa yang bisa melihat data gaji?</summary><p>Hanya peran yang Anda izinkan. Karyawan hanya melihat slip gajinya sendiri.</p></details>
+    </div>
+  </div>
+</section>
+<section class="tutup">
+  <div class="in">
+    <h2 class="mc">Mulai dari obrolan <em>dua jam.</em></h2>
+    <p class="sub mc">Ceritakan cara kerja usaha Anda. Kami dengarkan, lalu Anda yang memutuskan.</p>
+    <div class="aksi mc">
+      <a class="btn utama" href="https://wa.me/6287887177885?text=Halo%20Rakit%20Sistem%2C%20saya%20mau%20jadwalkan%20ngobrol." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp Ibnu</a>
+      <a class="btn garis" href="https://wa.me/6281398929820?text=Halo%20Rakit%20Sistem%2C%20saya%20mau%20jadwalkan%20ngobrol." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp Ryan</a>
+    </div>
+  </div>
+</section></main>
+<footer class="dark">
+  <div class="in">
+    <a class="logo gelap" href="index.html" aria-label="Rakit Sistem"><svg class="lm" aria-hidden="true"><use href="#rmark"/></svg><span class="word">Rak<span class="bi">ı</span>t Sistem</span></a>
+    <span class="jalur"><a href="perusahaan.html">Untuk perusahaan</a><a href="usaha-kecil.html">Untuk UMKM</a><a href="sekolah.html">Untuk sekolah</a><a href="privasi.html">Privasi</a></span>
+    <span>© 2026 Rakit Sistem</span>
+  </div>
+</footer>
+<div class="bilah" id="bilah">
+  <span id="bilahTeks" aria-live="polite">Belum ada bagian terpasang</span>
+  <a class="btn" id="bilahAksi" href="#rakit">Rakit</a>
+</div>
+<script src="site.js?v=2"></script>
+</body>
+</html>
